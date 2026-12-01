@@ -42,7 +42,7 @@ from datasets import load_dataset, load_metric
 
 SparseML is integrated with Hugging Face, so we can use the `datasets` class to load datasets from the Hugging Face hub or from local files.
 
-[Rotten Tomatoes Dataset Card](https://huggingface.co/datasets/rotten_tomatoes)
+[Rotten Tomatoes Dataset Card](https://huggingface.co/datasets/cornell-movie-review-data/rotten_tomatoes)
 
 
 ```python
